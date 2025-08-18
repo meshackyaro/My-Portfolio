@@ -85,8 +85,8 @@ body {
 .mb-6 {
   margin-bottom: 1.5rem;
 }
-.text-yellow-400 {
-  color: #fbbf24;
+.text-green-400 {
+  color: darkgreen;
 }
 .text-lg {
   font-size: 1.125rem;
@@ -124,8 +124,8 @@ body {
 .border-2 {
   border-width: 2px;
 }
-.border-yellow-400 {
-  border-color: #fbbf24;
+.border-green-400 {
+  border-color: darkgreen;
 }
 .overflow-hidden {
   overflow: hidden;
@@ -133,12 +133,12 @@ body {
 .bg-gradient-to-br {
   background-image: linear-gradient(to bottom right, var(--tw-gradient-stops));
 }
-.from-orange-300 {
-  --tw-gradient-from: #fdba74;
-  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to, rgba(253, 186, 116, 0));
+.from-green-300 {
+  --tw-gradient-from: darkgreen;
+  --tw-gradient-stops: var(--tw-gradient-from), var(rgba(0, 186, 0));
 }
 .to-orange-400 {
-  --tw-gradient-to: #fb923c;
+  --tw-gradient-to: darkgreen;
 }
 .w-full {
   width: 100%;
@@ -236,11 +236,11 @@ body {
   padding-top: 0.25rem;
   padding-bottom: 0.25rem;
 }
-.bg-yellow-400\/20 {
-  background-color: rgba(251, 191, 36, 0.2);
+.bg-green-400\/20 {
+  background-color: rgba(0, 191, 0, 0.2);
 }
-.border-yellow-400\/30 {
-  border-color: rgba(251, 191, 36, 0.3);
+.border-green-400\/30 {
+  border-color: rgba(0, 191, 36, 0.3);
 }
 .rounded {
   border-radius: 0.25rem;
@@ -263,8 +263,8 @@ body {
 .right-2 {
   right: 0.5rem;
 }
-.bg-yellow-400 {
-  background-color: #fbbf24;
+.bg-green-400 {
+  background-color: darkgreen;
 }
 .text-black {
   color: #000000;
@@ -285,8 +285,8 @@ body {
 .w-4 {
   width: 1rem;
 }
-.hover\:text-yellow-400:hover {
-  color: #fbbf24;
+.hover\:text-green-400:hover {
+  color: darkgreen;
 }
 .flex-wrap {
   flex-wrap: wrap;
@@ -320,8 +320,8 @@ body {
   padding-top: 0.75rem;
   padding-bottom: 0.75rem;
 }
-.hover\:bg-yellow-500:hover {
-  background-color: #f59e0b;
+.hover\:bg-green-500:hover {
+  background-color: darkgreen;
 }
 .hover\:text-black:hover {
   color: #000000;
@@ -355,7 +355,7 @@ body {
   align-items: center;
   gap: 0.5rem;
   padding: 0.5rem 1rem;
-  background-color: #fbbf24;
+  background-color: darkgreen;
   color: #000000;
   border-radius: 0.5rem;
   text-decoration: none;
@@ -364,7 +364,7 @@ body {
 }
 
 .cv-button:hover {
-  background-color: #f59e0b;
+  background-color: darkgreen;
 }
 
 /* Main Content */
@@ -417,7 +417,7 @@ body {
 }
 
 .hero-description {
-  color: #fbbf24;
+  color: darkgreen;
   font-size: 1.125rem;
   margin-bottom: 3rem;
   max-width: 28rem;
@@ -452,9 +452,9 @@ body {
   width: 20rem;
   height: 24rem;
   border-radius: 1rem;
-  border: 2px solid #fbbf24;
+  border: 2px solid darkgreen;
   overflow: hidden;
-  background: linear-gradient(to bottom right, #fdba74, #fb923c);
+  background: linear-gradient(green, darkgreen);
 }
 
 .profile-image img {
@@ -514,7 +514,7 @@ body {
 }
 
 .category-icon {
-  color: #fbbf24;
+  color: darkgreen;
   margin-bottom: 1rem;
   display: flex;
   justify-content: center;
@@ -527,7 +527,7 @@ body {
 }
 
 .category-count {
-  color: #fbbf24;
+  color: darkgreen;
   font-weight: 500;
   margin-bottom: 0.5rem;
 }
@@ -564,7 +564,7 @@ body {
 }
 
 .section-description {
-  color: #fbbf24;
+  color: darkgreen;
   font-size: 0.875rem;
   line-height: 1.625;
 }
@@ -626,7 +626,7 @@ body {
 .skill-badge {
   font-size: 0.875rem;
   background-color: rgba(251, 191, 36, 0.2);
-  color: #fbbf24;
+  color: darkgreen;
   border: 1px solid rgba(251, 191, 36, 0.3);
   padding: 0.25rem 0.5rem;
   border-radius: 0.25rem;
@@ -657,7 +657,7 @@ body {
 
 .projects-subtitle {
   text-align: center;
-  color: #fbbf24;
+  color: darkgreen;
   margin-bottom: 3rem;
   font-size: 1.125rem;
 }
@@ -708,7 +708,7 @@ body {
   position: absolute;
   top: 0.5rem;
   right: 0.5rem;
-  background-color: #fbbf24;
+  background-color: darkgreen;
   color: #000000;
   padding: 0.25rem 0.5rem;
   border-radius: 0.25rem;
@@ -745,7 +745,7 @@ body {
 }
 
 .project-link:hover {
-  color: #fbbf24;
+  color: darkgreen;
 }
 
 .project-description {
@@ -763,7 +763,7 @@ body {
 
 .tech-badge {
   font-size: 0.75rem;
-  color: #fbbf24;
+  color: darkgreen;
   border: 1px solid rgba(251, 191, 36, 0.3);
   padding: 0.125rem 0.375rem;
   border-radius: 0.25rem;
@@ -788,14 +788,14 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  color: #fbbf24;
+  color: darkgreen;
   text-decoration: none;
   font-weight: 500;
   transition: color 0.3s;
 }
 
 .github-link:hover {
-  color: #f59e0b;
+  color: darkgreen;
 }
 
 /* Contact Section */
@@ -859,22 +859,22 @@ body {
 }
 
 .contact-btn.primary {
-  background-color: #fbbf24;
+  background-color: darkgreen;
   color: #000000;
 }
 
 .contact-btn.primary:hover {
-  background-color: #f59e0b;
+  background-color: darkgreen;
 }
 
 .contact-btn.secondary {
   background-color: transparent;
-  color: #fbbf24;
-  border: 1px solid #fbbf24;
+  color: darkgreen;
+  border: 1px solid green;
 }
 
 .contact-btn.secondary:hover {
-  background-color: #fbbf24;
+  background-color: darkgreen;
   color: #000000;
 }
 

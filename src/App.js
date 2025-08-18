@@ -148,14 +148,10 @@ function App() {
         <h1 className="logo">Bimbim.</h1>
       </header>
 
-      {/* Main Content */}
       <main className="main">
         <div className="container">
-          {/* Hero Section */}
           <div id="home" className="hero-section">
-            {/* Left Column */}
             <div className="hero-content">
-              {/* Main Heading */}
               <div className="hero-text">
                 <h2 className="hero-title">
                   Software
@@ -169,7 +165,6 @@ function App() {
                 </p>
               </div>
 
-              {/* Two Column Description */}
               <div className="hero-stats">
                 <div>
                   <p className="stat-text">
@@ -184,15 +179,12 @@ function App() {
               </div>
             </div>
 
-            {/* Right Column - Profile Image */}
             <div className="hero-image">
               <div className="image-placeholder"></div>
             </div>
           </div>
 
-          {/* Bottom Sections */}
           <div className="bottom-sections">
-            {/* Development Section */}
             <div className="section">
               <h3 className="section-title">Development</h3>
               <p className="section-description">
@@ -203,7 +195,6 @@ function App() {
               </p>
             </div>
 
-            {/* Engineering Section */}
             <div className="section">
               <h3 className="section-title">Engineering</h3>
               <p className="section-description">
@@ -215,7 +206,6 @@ function App() {
             </div>
           </div>
 
-          {/* Project Categories */}
           <section className="categories-section">
             <div className="categories-container">
               <h2 className="categories-title">Project Categories</h2>
@@ -232,7 +222,6 @@ function App() {
             </div>
           </section>
 
-          {/* Skills Section */}
           <section id="skills" className="skills-section">
             <div className="skills-container">
               <h2 className="skills-title">Skills & Technologies</h2>
@@ -246,7 +235,6 @@ function App() {
             </div>
           </section>
 
-          {/* Projects Section */}
           <section id="projects" className="projects-section">
             <div className="projects-container">
               <h2 className="projects-title">Featured Projects</h2>
@@ -285,7 +273,6 @@ function App() {
                 ))}
               </div>
 
-              {/* Additional Projects Note */}
               <div className="more-projects">
                 <p className="more-projects-text">
                   + More projects including Data Structures & Algorithms implementations, Python OOP applications, and
@@ -333,7 +320,6 @@ function App() {
         </div>
       </main>
 
-      {/* Footer */}
       <footer className="footer">
         <div className="footer-container">
           <p className="footer-text">© 2024 Baliqis Sulaiman Mosunmola. Built with React and CSS.</p>

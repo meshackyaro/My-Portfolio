@@ -17,7 +17,6 @@ body {
   color: #ffffff;
 }
 
-/* Header */
 .header {
   padding: 2rem;
 }
@@ -27,7 +26,6 @@ body {
   font-weight: 500;
 }
 
-/* Main */
 .main {
   padding: 2rem;
 }
@@ -37,7 +35,6 @@ body {
   margin: 0 auto;
 }
 
-/* Hero Section */
 .hero-section {
   display: grid;
   grid-template-columns: 1fr;
@@ -77,7 +74,7 @@ body {
 }
 
 .hero-description {
-  color: #fbbf24;
+  color: darkgreen;
   font-size: 1.125rem;
   max-width: 28rem;
   line-height: 1.6;
@@ -114,7 +111,7 @@ body {
   height: 20rem;
   background-color: #1f2937;
   border-radius: 0.5rem;
-  border: 2px solid #fbbf24;
+  border: 2px solid green;
 }
 
 /* Bottom Sections */
@@ -144,12 +141,11 @@ body {
 }
 
 .section-description {
-  color: #fbbf24;
+  color: darkgreen;
   font-size: 0.875rem;
   line-height: 1.6;
 }
 
-/* Project Categories */
 .categories-section {
   padding: 5rem 0;
 }
@@ -199,7 +195,7 @@ body {
 }
 
 .category-icon {
-  color: #fbbf24;
+  color: darkgreen;
   margin-bottom: 1rem;
   display: flex;
   justify-content: center;
@@ -212,7 +208,7 @@ body {
 }
 
 .category-count {
-  color: #fbbf24;
+  color: darkgreen;
   font-weight: 500;
   margin-bottom: 0.5rem;
 }
@@ -222,7 +218,6 @@ body {
   font-size: 0.875rem;
 }
 
-/* Skills Section */
 .skills-section {
   padding: 5rem 0;
 }
@@ -278,14 +273,13 @@ body {
 
 .skill-badge {
   font-size: 0.875rem;
-  background-color: rgba(251, 191, 36, 0.2);
-  color: #fbbf24;
-  border: 1px solid rgba(251, 191, 36, 0.3);
+  background-color: rgba(0, 301, 36, 0.3);
+  color: white;
+  border: 1px solid rgba(0, 301, 36, 0.3);
   padding: 0.25rem 0.5rem;
   border-radius: 0.25rem;
 }
 
-/* Projects Section */
 .projects-section {
   padding: 5rem 0;
 }
@@ -310,7 +304,7 @@ body {
 
 .projects-subtitle {
   text-align: center;
-  color: #fbbf24;
+  color: darkgreen;
   margin-bottom: 3rem;
   font-size: 1.125rem;
 }
@@ -361,7 +355,7 @@ body {
   position: absolute;
   top: 0.5rem;
   right: 0.5rem;
-  background-color: #fbbf24;
+  background-color: darkgreen;
   color: #000;
   padding: 0.25rem 0.5rem;
   border-radius: 0.25rem;
@@ -398,7 +392,7 @@ body {
 }
 
 .project-link:hover {
-  color: #fbbf24;
+  color: darkgreen;
 }
 
 .project-description {
@@ -416,8 +410,8 @@ body {
 
 .tech-badge {
   font-size: 0.75rem;
-  color: #fbbf24;
-  border: 1px solid rgba(251, 191, 36, 0.3);
+  color: darkgreen;
+  border: 1px solid rgba(0, 291, 36, 0.3);
   padding: 0.125rem 0.375rem;
   border-radius: 0.25rem;
 }
@@ -441,14 +435,14 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  color: #fbbf24;
+  color: darkgreen;
   text-decoration: none;
   font-weight: 500;
   transition: color 0.3s;
 }
 
 .github-link:hover {
-  color: #f59e0b;
+  color: darkgreen;
 }
 
 /* Contact Section */
@@ -511,22 +505,22 @@ body {
 }
 
 .contact-btn.primary {
-  background-color: #fbbf24;
+  background-color: darkgreen;
   color: #000000;
 }
 
 .contact-btn.primary:hover {
-  background-color: #f59e0b;
+  background-color: darkgreen;
 }
 
 .contact-btn.secondary {
   background-color: transparent;
-  color: #fbbf24;
-  border: 1px solid #fbbf24;
+  color: darkgreen;
+  border: 1px solid green;
 }
 
 .contact-btn.secondary:hover {
-  background-color: #fbbf24;
+  background-color: darkgreen;
   color: #000000;
 }
 
